@@ -1,0 +1,6 @@
+{
+  "name": "Legal Aid Management System",
+  "description": "Legal Aid Management System for Somaliland Lawyers Association",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
